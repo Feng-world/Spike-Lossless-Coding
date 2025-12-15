@@ -1,0 +1,17 @@
+﻿C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\Microsoft.CppBuild.targets(538,5): warning MSB8028: 中间目录(x64\Debug\)包含从另一个项目(vidar2pre_24bit.vcxproj)共享的文件。   这会导致错误的清除和重新生成行为。
+  main.cpp
+  pre_32bit.cpp
+C:\VS.xiangmu\vidar2pre_24bit\vidar2pre_24bit\pre_32bit.cpp(854,21): warning C4018: “<”: 有符号/无符号不匹配
+C:\VS.xiangmu\vidar2pre_24bit\vidar2pre_24bit\pre_32bit.cpp(889,21): warning C4018: “<”: 有符号/无符号不匹配
+C:\VS.xiangmu\vidar2pre_24bit\vidar2pre_24bit\pre_32bit.cpp(924,21): warning C4018: “<”: 有符号/无符号不匹配
+  vidar.cpp
+C:\VS.xiangmu\vidar2pre_24bit\vidar2pre_24bit\vidar.cpp(363,12): warning C4477: “printf”: 格式字符串“%d”需要类型“int”的参数，但可变参数 1 拥有了类型“size_t”
+      C:\VS.xiangmu\vidar2pre_24bit\vidar2pre_24bit\vidar.cpp(363,12):
+      请考虑在格式字符串中使用“%zd”
+  
+  正在生成代码...
+C:\VS.xiangmu\vidar2pre_24bit\vidar2pre_24bit\pre_32bit.cpp(1743,1): warning C4715: “predictNextData_32bit”: 不是所有的控件路径都返回值
+C:\VS.xiangmu\vidar2pre_24bit\vidar2pre_24bit\pre_32bit.cpp(1794,1): warning C4715: “predictNextData_16bit”: 不是所有的控件路径都返回值
+C:\VS.xiangmu\vidar2pre_24bit\vidar2pre_24bit\pre_32bit.cpp(1845,1): warning C4715: “predictNextData_8bit”: 不是所有的控件路径都返回值
+  LINK : 没有找到 C:\VS.xiangmu\vidar2pre_24bit\x64\Debug\vidar2pre_32bit.exe 或上一个增量链接没有生成它；正在执行完全链接
+  vidar2pre_24bit.vcxproj -> C:\VS.xiangmu\vidar2pre_24bit\x64\Debug\vidar2pre_32bit.exe
